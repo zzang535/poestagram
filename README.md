@@ -93,7 +93,7 @@ npm run dev
 Poestagram is a community service for players of **Path of Exile**, an action RPG where sharing character builds and loot is a big part of the culture. General social apps compress images and are not built around game clips, and game forums are text-first. Poestagram puts images and short videos at the center.
 
 - **Period**: March 2025 – December 2025
-- **Role**: Solo. Planning, UI design, frontend, backend and infrastructure
+- **Role**: Personal project. Planning, UI design, frontend, backend and infrastructure
 - **Repositories**: Frontend (this repo) · Backend [poestagram-api](https://github.com/zzang535/poestagram-api)
 
 ### Key Features
@@ -159,7 +159,7 @@ npm run dev
 Poestagram은 액션 RPG **Path of Exile** 플레이어를 위한 커뮤니티 서비스입니다. 이 게임은 캐릭터 빌드와 획득 아이템을 공유하는 문화가 강하지만, 일반 SNS는 이미지가 압축되고 게임 영상에 맞춰져 있지 않으며, 게임 게시판은 글 중심입니다. Poestagram은 이미지와 짧은 영상을 중심에 두었습니다.
 
 - **기간**: 2025년 3월 ~ 2025년 12월
-- **역할**: 1인 개발. 기획 · UI 디자인 · 프런트엔드 · 백엔드 · 인프라
+- **역할**: 개인 프로젝트. 기획 · UI 디자인 · 프런트엔드 · 백엔드 · 인프라
 - **저장소**: 프런트엔드(이 저장소) · 백엔드 [poestagram-api](https://github.com/zzang535/poestagram-api)
 
 ### 주요 기능
