@@ -64,6 +64,26 @@ Poestagram は、アクションRPG **Path of Exile** のプレイヤー向け�
 | バックエンド | FastAPI・SQLAlchemy 2・Alembic・MySQL・JWT |
 | メディア・インフラ | AWS S3・CloudFront・Docker・Vercel |
 
+### アーキテクチャ
+
+```mermaid
+flowchart LR
+  U[Browser] --> F[Next.js<br>Vercel]
+  F -->|REST + JWT| A[FastAPI<br>Docker]
+  A --> D[(MySQL)]
+  A -->|upload, thumbnail| S[(AWS S3)]
+  S --> C[CloudFront]
+  C -->|images, videos| U
+```
+
+### ローカル実行
+
+```bash
+npm install
+echo "NEXT_PUBLIC_API_URL=http://localhost:8000" > .env.local
+npm run dev
+```
+
 ---
 
 ## English
@@ -109,6 +129,26 @@ A single environment variable (`MAINTENANCE_MODE`) switches every page to a main
 | State · i18n · Motion | Zustand · next-intl · GSAP |
 | Backend | FastAPI · SQLAlchemy 2 · Alembic · MySQL · JWT |
 | Media · Infra | AWS S3 · CloudFront · Docker · Vercel |
+
+### Architecture
+
+```mermaid
+flowchart LR
+  U[Browser] --> F[Next.js<br>Vercel]
+  F -->|REST + JWT| A[FastAPI<br>Docker]
+  A --> D[(MySQL)]
+  A -->|upload, thumbnail| S[(AWS S3)]
+  S --> C[CloudFront]
+  C -->|images, videos| U
+```
+
+### Getting Started
+
+```bash
+npm install
+echo "NEXT_PUBLIC_API_URL=http://localhost:8000" > .env.local
+npm run dev
+```
 
 ---
 
@@ -156,9 +196,7 @@ Poestagram은 액션 RPG **Path of Exile** 플레이어를 위한 커뮤니티 �
 | 백엔드 | FastAPI · SQLAlchemy 2 · Alembic · MySQL · JWT |
 | 미디어 · 인프라 | AWS S3 · CloudFront · Docker · Vercel |
 
----
-
-## Architecture
+### 구성도
 
 ```mermaid
 flowchart LR
@@ -170,7 +208,7 @@ flowchart LR
   C -->|images, videos| U
 ```
 
-## Getting Started
+### 로컬 실행
 
 ```bash
 npm install
